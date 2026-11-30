@@ -1,2 +1,14 @@
+# raw Kaggle files are too large for GitHub
+data/raw/
+archive/
 *.csv
-*.csv*
+!data/*.csv.gz
+.venv/
+__pycache__/
+
+# local only: not part of the submission
+HOW_TO_FINISH.md
+original_work/
+data_out.zip
+.ipynb_checkpoints/
+.streamlit/secrets.toml

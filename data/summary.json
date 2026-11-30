@@ -1,0 +1,179 @@
+{
+  "postings_raw": 123849,
+  "postings": 119176,
+  "reposts": 4673,
+  "titles": 71536,
+  "top_titles": {
+    "Customer Service Representative": 448.0,
+    "Sales Manager": 438.0,
+    "Project Manager": 358.0,
+    "Assistant Store Manager": 284.0,
+    "Administrative Assistant": 255.0
+  },
+  "skill_share": {
+    "Information Technology": 20.8,
+    "Sales": 17.3,
+    "Management": 16.6,
+    "Manufacturing": 14.5,
+    "Health Care Provider": 13.7,
+    "Business Development": 10.7,
+    "Engineering": 10.3,
+    "Other": 10.0
+  },
+  "industry_share": {
+    "Hospitals and Health Care": 14.7,
+    "Retail": 8.8,
+    "IT Services and IT Consulting": 8.3,
+    "Staffing and Recruiting": 6.7,
+    "Financial Services": 6.3
+  },
+  "top_states": {
+    "CA": 11660.0,
+    "TX": 10154.0,
+    "NY": 6424.0,
+    "FL": 5944.0,
+    "NC": 4942.0
+  },
+  "top_companies": {
+    "Liberty Healthcare and Rehabilitation Services": 1108.0,
+    "The Job Network": 987.0,
+    "Lowe's Companies, Inc.": 525.0
+  },
+  "work_share": {
+    "Full-time": 79.6,
+    "Contract": 9.9,
+    "Part-time": 7.9,
+    "Temporary": 1.0,
+    "Internship": 0.8,
+    "Volunteer": 0.4,
+    "Other": 0.4
+  },
+  "experience_share": {
+    "Mid-Senior level": 33.4,
+    "Entry level": 29.1,
+    "Not specified": 24.3,
+    "Associate": 7.9,
+    "Director": 3.0,
+    "Internship": 1.2,
+    "Executive": 1.0
+  },
+  "remote_pct": 12.2,
+  "remote_by_type": {
+    "Contract": 26.3,
+    "Volunteer": 22.9,
+    "Internship": 22.6,
+    "Other": 16.3,
+    "Full-time": 11.0,
+    "Temporary": 7.3,
+    "Part-time": 5.9
+  },
+  "remote_by_level": {
+    "Associate": 12.1,
+    "Director": 17.8,
+    "Entry level": 5.4,
+    "Executive": 18.4,
+    "Internship": 6.3,
+    "Mid-Senior level": 14.8,
+    "Not specified": 16.2
+  },
+  "remote_by_skill": {
+    "Writing/Editing": 30.5,
+    "Consulting": 27.6,
+    "Product Management": 24.4,
+    "Analyst": 23.3,
+    "Public Relations": 22.3
+  },
+  "pay_n": 34806,
+  "pay_median": 82500.0,
+  "pay_p25": 52500.0,
+  "pay_p75": 125000.0,
+  "pay_by_level": {
+    "Executive": 193750.0,
+    "Director": 166650.0,
+    "Mid-Senior level": 108500.0,
+    "Not specified": 78000.0,
+    "Associate": 75000.0,
+    "Entry level": 52500.0,
+    "Internship": 48464.0
+  },
+  "pay_by_skill": {
+    "Product Management": 142500.0,
+    "Strategy/Planning": 121104.8,
+    "Legal": 120047.5,
+    "Engineering": 120000.0,
+    "Consulting": 115000.0
+  },
+  "pay_by_state": {
+    "DC": 99291.8,
+    "CA": 93600.0,
+    "WA": 93195.0,
+    "NY": 91427.2,
+    "NJ": 90000.0
+  },
+  "pay_by_industry": {
+    "Software Development": 139029.4,
+    "IT Services and IT Consulting": 115000.0,
+    "Pharmaceutical Manufacturing": 108080.0,
+    "Financial Services": 105000.0,
+    "Construction": 99625.0
+  },
+  "remote_pay_raw_diff": 46.7,
+  "remote_pay_within_level": {
+    "Internship": {
+      "Not flagged": 48880.0,
+      "Remote": 46800.0,
+      "difference_%": -4.3
+    },
+    "Entry level": {
+      "Not flagged": 51937.6,
+      "Remote": 77500.0,
+      "difference_%": 49.2
+    },
+    "Associate": {
+      "Not flagged": 72800.0,
+      "Remote": 80197.0,
+      "difference_%": 10.2
+    },
+    "Mid-Senior level": {
+      "Not flagged": 104500.0,
+      "Remote": 125000.0,
+      "difference_%": 19.6
+    },
+    "Director": {
+      "Not flagged": 163500.0,
+      "Remote": 177075.0,
+      "difference_%": 8.3
+    },
+    "Executive": {
+      "Not flagged": 180000.0,
+      "Remote": 225000.0,
+      "difference_%": 25.0
+    },
+    "Not specified": {
+      "Not flagged": 75000.0,
+      "Remote": 99550.0,
+      "difference_%": 32.7
+    }
+  },
+  "remote_pay_higher": "6/7",
+  "contract_vs_fulltime": "5/5",
+  "mid_vs_entry_remote": "10/10",
+  "mid_vs_entry_pay": "10/10",
+  "salary_status": {
+    "Valid": 34806,
+    "Looks hourly (wrong label)": 377,
+    "Below $15,080 a year": 61,
+    "Looks yearly (wrong label)": 25,
+    "Unpaid": 14,
+    "Not USD": 14,
+    "Above period limit": 10
+  },
+  "normalized_salary_implausible": 487,
+  "benefit_share": {
+    "401(k)": 80.1,
+    "Medical insurance": 33.4,
+    "Vision insurance": 31.6,
+    "Disability insurance": 26.7,
+    "Dental insurance": 23.2
+  }
+}
