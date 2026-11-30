@@ -40,7 +40,8 @@ The raw files are too large for GitHub. The notebook writes small cleaned files 
 |---|---|
 | `analysis.ipynb` | The full analysis: first look, cleaning, features, one/two/many-variable analysis, answers, conclusion |
 | `app.py` | Streamlit app with filters, charts and a job explorer |
-| `charts.py` | Chart code shared by the notebook and the app |
+| `charts.py` | Static chart code (Matplotlib, Seaborn) shared by the notebook and the app |
+| `plotly_charts.py` | Interactive Plotly charts used in the notebook |
 | `data/` | Cleaned data written by the notebook |
 | `pyproject.toml`, `uv.lock` | Python packages, managed with uv |
 
@@ -50,6 +51,8 @@ You need [uv](https://docs.astral.sh/uv/).
 1. Create the environment: `uv sync`
 2. Unzip the Kaggle files into `data/raw/`, so that `data/raw/postings.csv` exists.
 3. Run the notebook: `uv run jupyter lab`, open `analysis.ipynb`, then **Run > Run All Cells**.
+The Plotly charts are interactive in Jupyter and VS Code. GitHub's notebook preview does not show them; the static charts and tables show the same data.
+
 4. Start the app: `uv run streamlit run app.py`
 
 ## Main cleaning decisions
