@@ -12,3 +12,4 @@ original_work/
 data_out.zip
 .ipynb_checkpoints/
 .streamlit/secrets.toml
+.deepeval

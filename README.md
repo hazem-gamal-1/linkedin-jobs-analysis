@@ -2,7 +2,7 @@
 
 **Team:** Hazem Gamal · Menna Osama · Ahmed Essam
 
-**🔗 Live app:** `ADD-YOUR-STREAMLIT-LINK-HERE`
+**🔗 Live app:** [https://linkedin-jobs-analysis.streamlit.app/](https://linkedin-jobs-analysis.streamlit.app/)
 
 ## Our question
 **What does the US job market on LinkedIn offer a job seeker?**
