@@ -1,0 +1,29 @@
+{
+  "missing_pct": {
+    "med_salary": 94.93,
+    "remote_allowed": 87.69,
+    "max_salary": 75.94,
+    "min_salary": 75.94,
+    "pay_period": 70.87,
+    "currency": 70.87,
+    "normalized_salary": 70.87,
+    "formatted_experience_level": 23.75,
+    "company_name": 1.39,
+    "company_id": 1.39,
+    "description": 0.01,
+    "job_id": 0.0,
+    "title": 0.0,
+    "location": 0.0,
+    "formatted_work_type": 0.0,
+    "listed_time": 0.0
+  },
+  "salary_status": {
+    "Valid": 34806,
+    "Looks hourly (wrong label)": 377,
+    "Below $15,080 a year": 61,
+    "Looks yearly (wrong label)": 25,
+    "Unpaid": 14,
+    "Not USD": 14,
+    "Above period limit": 10
+  }
+}
